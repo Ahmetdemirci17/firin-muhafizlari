@@ -6,9 +6,10 @@
 
 ## Android APK İndir
 
-Kuruluma hazır **Android Release APK** dosyasını [Releases (v1.0.0)](https://github.com/Ahmetdemirci17/firin-muhafizlari/releases/tag/v1.0.0) sayfasından doğrudan indirebilirsiniz:
+Kuruluma hazır **Android Release APK** dosyasını doğrudan tek tıkla indirebilirsiniz:
 
-- **`firin-muhafizlari-v1.0.0.apk`** (Android 7.0+ / Portrait kilitli, özel ikonlu, 50.3 MB)
+- **[`firin-muhafizlari-v1.0.0.apk` İndir (48 MB)](https://github.com/Ahmetdemirci17/firin-muhafizlari/raw/main/releases/firin-muhafizlari-v1.0.0.apk)** *(Android 7.0+, dikey kilitli, özel başlatıcı ikonu)*
+- Sürüm notları: [Releases (`v1.0.0`)](https://github.com/Ahmetdemirci17/firin-muhafizlari/releases/tag/v1.0.0)
 
 ## Öne Çıkan Özellikler
 
